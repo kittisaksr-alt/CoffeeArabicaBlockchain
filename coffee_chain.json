@@ -1,0 +1,333 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-07-16 00:49:02.169879",
+    "data": {
+      "info": "Genesis Block - Thai Arabica Coffee Chain"
+    },
+    "previous_hash": "0",
+    "nonce": 0,
+    "hash": "91f0d8979b88df66385f316e34dd6b03a9bf590ddb68fb7eefa2a2f77c307c53"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-07-16 00:49:02.169917",
+    "data": {
+      "stage": "เกษตรกร",
+      "lot_id": "FARM-2026-001",
+      "gps": "19.9105,99.2626",
+      "variety": "Catimor",
+      "harvest_date": "2026-01-15",
+      "weight_kg": 500
+    },
+    "previous_hash": "91f0d8979b88df66385f316e34dd6b03a9bf590ddb68fb7eefa2a2f77c307c53",
+    "nonce": 1904,
+    "hash": "0004e3b88dbf6b719806df39a744ff0fa0e7922c8a7ae68ced9ede28952770f4"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-07-16 00:49:02.174372",
+    "data": {
+      "stage": "โรงแปรรูป",
+      "lot_id": "MILL-2026-001",
+      "source_lot": "FARM-2026-001",
+      "process_method": "washed",
+      "output_weight_kg": 100
+    },
+    "previous_hash": "0004e3b88dbf6b719806df39a744ff0fa0e7922c8a7ae68ced9ede28952770f4",
+    "nonce": 1207,
+    "hash": "000c5f37cf0a1d022bdc51c024c37bef8c7187fab5210ddeefe483441ecb6e03"
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-07-16 00:49:02.177136",
+    "data": {
+      "stage": "ผู้ส่งออก",
+      "lot_id": "EXPORT-2026-001",
+      "source_lot": "MILL-2026-001",
+      "container_no": "TCLU1234567"
+    },
+    "previous_hash": "000c5f37cf0a1d022bdc51c024c37bef8c7187fab5210ddeefe483441ecb6e03",
+    "nonce": 639,
+    "hash": "0003f210ce618cde851b3e12e2d72afff4ae537b073b50b0be0727eed5a2ffe9"
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-07-16 00:49:02.178485",
+    "data": {
+      "stage": "ผู้จำหน่าย",
+      "lot_id": "ROAST-2026-001",
+      "source_lot": "EXPORT-2026-001",
+      "roast_date": "2026-03-20",
+      "roast_level": "medium"
+    },
+    "previous_hash": "0003f210ce618cde851b3e12e2d72afff4ae537b073b50b0be0727eed5a2ffe9",
+    "nonce": 26552,
+    "hash": "000b0ccb8744d09c294aa09c59bc99f1e1b0b3f2c92fcc3b0fda36f9f9d05651"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-07-16 00:49:55.705919",
+    "data": {
+      "stage": "เกษตรกร",
+      "lot_id": "FARM-2026-002",
+      "farmer_name": "สหกรณ์แม่แจ่ม",
+      "gps": "18.5432,98.5210",
+      "variety": "Catimor",
+      "harvest_date": "2026-02-10",
+      "weight_kg": 320
+    },
+    "previous_hash": "000b0ccb8744d09c294aa09c59bc99f1e1b0b3f2c92fcc3b0fda36f9f9d05651",
+    "nonce": 4641,
+    "hash": "0000a6e3bdd904cae29a4d36d3f376f4204a5ebe0b58b1da85ecae7dc2dfe287"
+  },
+  {
+    "index": 6,
+    "timestamp": "2026-07-16 00:53:49.180049",
+    "data": {
+      "stage": "โรงแปรรูป",
+      "lot_id": "MILL-2026-002",
+      "source_lot": "FARM-2026-002",
+      "process_method": "washed",
+      "moisture_percent": 11.2,
+      "output_weight_kg": 64
+    },
+    "previous_hash": "0000a6e3bdd904cae29a4d36d3f376f4204a5ebe0b58b1da85ecae7dc2dfe287",
+    "nonce": 5469,
+    "hash": "000004997e7320bccac61604a20e3b91dc8f34ef7da9a4dc21252d336ae5d388"
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-07-16 01:01:44.099005",
+    "data": {
+      "stage": "เกษตรกร",
+      "lot_id": "FARM-2026-003",
+      "farmer_name": "ผาฮี้ฟาร์ม",
+      "gps": "19.0297,99.8861",
+      "variety": "Catimor",
+      "harvest_date": "2026-07-16",
+      "weight_kg": 500
+    },
+    "previous_hash": "000004997e7320bccac61604a20e3b91dc8f34ef7da9a4dc21252d336ae5d388",
+    "nonce": 6262,
+    "hash": "000d63d84624716f792e0664b42e254b31068d71adce8907d0e00cdca33216a5"
+  },
+  {
+    "index": 8,
+    "timestamp": "2026-07-16 01:02:33.051140",
+    "data": {
+      "stage": "โรงแปรรูป",
+      "lot_id": "MILL-2026-003",
+      "source_lot": "FARM-2026-003",
+      "process_method": "washed",
+      "moisture_percent": 12.5,
+      "output_weight_kg": 350
+    },
+    "previous_hash": "000d63d84624716f792e0664b42e254b31068d71adce8907d0e00cdca33216a5",
+    "nonce": 3556,
+    "hash": "00028354ae83eec399248fb0a2062e12d32c3ba0ebd18b525329e00589c9317c"
+  },
+  {
+    "index": 9,
+    "timestamp": "2026-07-16 01:03:01.481424",
+    "data": {
+      "stage": "ผู้ส่งออก",
+      "lot_id": "EXPORT-2026-002",
+      "source_lot": "MILL-2026-002",
+      "container_no": "001",
+      "ship_date": "2026-07-16",
+      "destination_port": "แหลมฉบัง"
+    },
+    "previous_hash": "00028354ae83eec399248fb0a2062e12d32c3ba0ebd18b525329e00589c9317c",
+    "nonce": 6867,
+    "hash": "000cfe577e2b5f400344123f7b03018375ea1841694f6e08dc425c58ab3d08e0"
+  },
+  {
+    "index": 10,
+    "timestamp": "2026-07-16 01:03:26.797003",
+    "data": {
+      "stage": "ผู้จำหน่าย",
+      "lot_id": "ROAST-2026-002",
+      "source_lot": "EXPORT-2026-002",
+      "roast_date": "2026-07-16",
+      "roast_level": "medium"
+    },
+    "previous_hash": "000cfe577e2b5f400344123f7b03018375ea1841694f6e08dc425c58ab3d08e0",
+    "nonce": 1881,
+    "hash": "000b4e048ed26f19ab00cf58e55f6fe17a0c53bb91592143569d7befe4528713"
+  },
+  {
+    "index": 11,
+    "timestamp": "2026-07-16 07:27:17.516486",
+    "data": {
+      "stage": "ผู้ส่งออก",
+      "lot_id": "EXPORT-2026-003",
+      "source_lot": "MILL-2026-003",
+      "container_no": "TCLU9988776",
+      "ship_date": "2026-04-05",
+      "destination_port": "Laem Chabang, ไทย"
+    },
+    "previous_hash": "000b4e048ed26f19ab00cf58e55f6fe17a0c53bb91592143569d7befe4528713",
+    "nonce": 11269,
+    "hash": "0006a0ebda5ab13f68f7e4ae4df3cd017a5fbdc3801c1ea27d805ff04837bb29"
+  },
+  {
+    "index": 12,
+    "timestamp": "2026-07-16 07:30:55.404271",
+    "data": {
+      "stage": "เกษตรกร",
+      "lot_id": "FARM-2026-004",
+      "farmer_name": "กลุ่มเกษตรกรปางขอน",
+      "gps": "19.9105,99.2626",
+      "variety": "Caturra",
+      "harvest_date": "2026-07-02",
+      "weight_kg": 500
+    },
+    "previous_hash": "0006a0ebda5ab13f68f7e4ae4df3cd017a5fbdc3801c1ea27d805ff04837bb29",
+    "nonce": 927,
+    "hash": "000f7f97d585d20993bae0ed36987151dc1dc547f69cc983a02fa0c2c487d07c"
+  },
+  {
+    "index": 13,
+    "timestamp": "2026-07-16 07:31:16.954354",
+    "data": {
+      "stage": "โรงแปรรูป",
+      "lot_id": "MILL-2026-004",
+      "source_lot": "FARM-2026-004",
+      "process_method": "semi-washed",
+      "moisture_percent": 10,
+      "output_weight_kg": 450
+    },
+    "previous_hash": "000f7f97d585d20993bae0ed36987151dc1dc547f69cc983a02fa0c2c487d07c",
+    "nonce": 2536,
+    "hash": "0005ba073502a68594317c808cb6bbe0b084e7c7cf6440a16a242d3be1131af6"
+  },
+  {
+    "index": 14,
+    "timestamp": "2026-07-16 07:31:35.080993",
+    "data": {
+      "stage": "ผู้ส่งออก",
+      "lot_id": "EXPORT-2026-004",
+      "source_lot": "MILL-2026-004",
+      "container_no": "002",
+      "ship_date": "2026-07-14",
+      "destination_port": "Singapore"
+    },
+    "previous_hash": "0005ba073502a68594317c808cb6bbe0b084e7c7cf6440a16a242d3be1131af6",
+    "nonce": 168,
+    "hash": "000f4104507eb69fb3f9db63885f0e87dd217dbf67792e67e792efcb2026befa"
+  },
+  {
+    "index": 15,
+    "timestamp": "2026-07-16 07:31:54.686743",
+    "data": {
+      "stage": "ผู้จำหน่าย",
+      "lot_id": "ROAST-2026-003",
+      "source_lot": "EXPORT-2026-003",
+      "roast_date": "2026-07-08",
+      "roast_level": "Dark (French/Italian)"
+    },
+    "previous_hash": "000f4104507eb69fb3f9db63885f0e87dd217dbf67792e67e792efcb2026befa",
+    "nonce": 960,
+    "hash": "0007cd0eb35100b62313675e8790657f8477332cd9bb72e1516f402c233e2925"
+  },
+  {
+    "index": 16,
+    "timestamp": "2026-07-16 07:41:56.983423",
+    "data": {
+      "stage": "เกษตรกร",
+      "lot_id": "FARM-2026-005",
+      "farmer_name": "กลุ่มเกษตรกรขุนช่างเคี่ยน",
+      "gps": "18.8720,98.9000",
+      "variety": "Bourbon",
+      "harvest_date": "2026-07-01",
+      "weight_kg": 2500
+    },
+    "previous_hash": "0007cd0eb35100b62313675e8790657f8477332cd9bb72e1516f402c233e2925",
+    "nonce": 944,
+    "hash": "0001d562d517e30301420dd1daedddea76e70da88b9e0860403b4f2099ce3c79"
+  },
+  {
+    "index": 17,
+    "timestamp": "2026-07-16 07:42:21.196746",
+    "data": {
+      "stage": "โรงแปรรูป",
+      "lot_id": "MILL-2026-005",
+      "source_lot": "FARM-2026-005",
+      "process_method": "natural (ตากแห้งทั้งผล)",
+      "moisture_percent": 10,
+      "output_weight_kg": 2000
+    },
+    "previous_hash": "0001d562d517e30301420dd1daedddea76e70da88b9e0860403b4f2099ce3c79",
+    "nonce": 685,
+    "hash": "000e38a43f33b9ab59a2132e1f5b9f7b1544049f28eed56782f135c9311a8df9"
+  },
+  {
+    "index": 18,
+    "timestamp": "2026-07-16 07:42:38.692390",
+    "data": {
+      "stage": "ผู้ส่งออก",
+      "lot_id": "EXPORT-2026-005",
+      "source_lot": "MILL-2026-005",
+      "container_no": "003",
+      "ship_date": "2026-07-16",
+      "destination_port": "Kobe, ญี่ปุ่น"
+    },
+    "previous_hash": "000e38a43f33b9ab59a2132e1f5b9f7b1544049f28eed56782f135c9311a8df9",
+    "nonce": 6858,
+    "hash": "0003d26ed560583f71f843d1d4b7ae42c33aa2990aa6912a9d51edca79af3366"
+  },
+  {
+    "index": 19,
+    "timestamp": "2026-07-16 07:42:45.061683",
+    "data": {
+      "stage": "ผู้จำหน่าย",
+      "lot_id": "ROAST-2026-004",
+      "source_lot": "EXPORT-2026-004",
+      "roast_date": "2026-07-15",
+      "roast_level": "Light (Cinnamon)"
+    },
+    "previous_hash": "0003d26ed560583f71f843d1d4b7ae42c33aa2990aa6912a9d51edca79af3366",
+    "nonce": 945,
+    "hash": "0009362aea4b3f82bc50bba0abb4f9c340ca999e58c40c7df1e2e4aca2d1fc9f"
+  },
+  {
+    "index": 20,
+    "timestamp": "2026-07-17 19:34:46.047825",
+    "data": {
+      "stage": "เกษตรกร",
+      "lot_id": "FARM-2026-006",
+      "farmer_name": "สหกรณ์ดอยช้าง",
+      "gps": "19.7830,99.3630",
+      "altitude_m": 1200,
+      "variety": "Typica",
+      "harvest_date": "2026-01-20",
+      "weight_kg": 800,
+      "certifications": [
+        "GAP (มกษ.)",
+        "Organic Thailand"
+      ]
+    },
+    "previous_hash": "0009362aea4b3f82bc50bba0abb4f9c340ca999e58c40c7df1e2e4aca2d1fc9f",
+    "nonce": 1515,
+    "hash": "0009ee9d29aea99a220ea4b35588e747a08c3da205850e3f65dd7101a5366e51"
+  },
+  {
+    "index": 21,
+    "timestamp": "2026-07-17 19:35:06.044205",
+    "data": {
+      "stage": "โรงแปรรูป",
+      "lot_id": "MILL-2026-006",
+      "source_lot": "FARM-2026-006",
+      "process_method": "honey (red)",
+      "moisture_percent": 13.0,
+      "output_weight_kg": 150,
+      "defect_count": 3,
+      "cupping_score": 84.5,
+      "grade": "Specialty (SCA ≥80)"
+    },
+    "previous_hash": "0009ee9d29aea99a220ea4b35588e747a08c3da205850e3f65dd7101a5366e51",
+    "nonce": 5,
+    "hash": "0003b9aea3ded1bd8e27dafc0063e1f8f5a234536cb2929a6a1061111c823d61"
+  }
+]
